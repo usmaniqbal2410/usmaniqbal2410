@@ -57,8 +57,8 @@ My focus is on writing **clean, reliable, and scalable code** while keeping user
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=usmaniqbal2410&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=E100FF&animate=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmaniqbal2410&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7" height="165" alt="Top Languages" />
-  <img src="https://streak-stats.vercel.app/?user=usmaniqbal2410&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=E100FF&currStreakLabel=A855F7" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmaniqbal2410&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7" height="165" alt="Top Languages" /> 
+  <img src="https://streak-stats.demolab.com/?user=usmaniqbal2410&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=E100FF&currStreakLabel=A855F7" height="165" alt="GitHub Streak" />
   <br/><br/>
   <img src="https://github-profile-trophies.vercel.app/?username=usmaniqbal2410&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
 </div>
